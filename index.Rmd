@@ -100,7 +100,7 @@ brew install ghostscript
 
 ## Compatibility
 
-Gannet is developed in MATLAB R2026a on macOS 26 Tahoe (Apple silicon). While reasonable effort is made to ensure legacy and cross-OS compatibility, an error-free user experience is not guaranteed.
+Gannet is developed in MATLAB R2026b on macOS 27 Golden Gate (Apple silicon). While reasonable effort is made to ensure legacy and cross-OS compatibility, an error-free user experience is not guaranteed.
 
 ## Supported file formats
 
